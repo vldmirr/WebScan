@@ -18,6 +18,9 @@
 ```bash
   git clone https://github.com/yourname/web-security-scanner.git
   cd web-security-scanner
+  touch .env
+  #добавить SECRET_KEY=ваш_секретный ключ Django
+  nano .env
   python -m venv venv
   source venv/bin/activate  # Windows: venv\Scripts\activate
   pip install -r requirements.txt
